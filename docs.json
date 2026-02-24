@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset password from Settings > Security."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase."
+  },
+  {
+    "title": "Shipping Information",
+    "content": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days."
+  },
+  {
+    "title": "Contact Support",
+    "content": "You can reach our support team at support@example.com or call 1-800-123-4567."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "To delete your account, go to Settings > Account > Delete Account. This action is permanent."
+  }
+]

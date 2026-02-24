@@ -1,0 +1,5 @@
+{
+  "name": "AI Support Assistant",
+  "description": "A full-stack AI-powered support assistant that answers based on product documentation.",
+  "requestFramePermissions": []
+}
